@@ -1,0 +1,28 @@
+---
+description: Contrato do MVP Página & Tinta - stack, carrinho e o que não entra agora
+alwaysApply: true
+---
+
+# Página & Tinta - MVP
+
+Fonte do contrato: guia AV5. O texto durável está em `docs/padrao/`. Não trocar a stack. Não antecipar ponto extra.
+
+Se a mudança alterar stack, banco, rota, carrinho, pedido, visual ou o que está fora do MVP, atualizar o arquivo do tema em `docs/padrao/` no mesmo trabalho. Escolha entre dois caminhos: gravar em `docs/decisoes/`.
+
+Capa por arquivo, cupom percentual, avaliação e painel de indicadores já entram. Ainda fora: pytest, GitHub Actions e deploy.
+
+- PostgreSQL 16. Schema só por Alembic. Consulta só com SQLAlchemy. Sem SQL concatenado.
+- FastAPI e Pydantic v2. Sucesso devolve o JSON do recurso, sem envelope `data`.
+- Erro: `{ "codigo": "TEXTO_CURTO", "mensagem": "frase para a tela" }`.
+- Preço e total nascem no servidor. O navegador não manda preço.
+- Senha com bcrypt. JWT no header `Authorization: Bearer`. Segredo só em variável de ambiente. `.env` fora do Git.
+- Front: React 18, Vite, React Router 6, `fetch`, Context, CSS em `frontend/src/styles/global.css`. Visual de livraria: ver `identidade-visual.mdc`.
+- Carrinho sem tabela `carrinho_item`. O visitante guarda os livros só na memória da aba. Quem está logado grava o carrinho em `sessionStorage` (`pagina_tinta_carrinho_{id}`) e o recarregar devolve os livros. Login só ao fechar o pedido. `POST /pedidos` recebe `{ "itens": [{ "produto_id": 1, "quantidade": 2 }], "cupom_codigo": null }`. O código é opcional. O desconto nasce no servidor.
+
+```text
+Visitante adiciona livro → carrinho no Context
+Fechar pedido sem login → /login e volta para /carrinho
+POST /pedidos → só produto_id e quantidade
+```
+
+Ordem: ambiente → models, migration e seed → auth → catálogo → front → carrinho → pedido → perfil.

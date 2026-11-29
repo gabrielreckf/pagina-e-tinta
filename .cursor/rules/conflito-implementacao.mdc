@@ -1,0 +1,26 @@
+---
+description: Dois caminhos válidos - parar e perguntar antes de editar
+alwaysApply: true
+---
+
+# Conflito com o que já existe
+
+Ao criar ou editar e achar dois caminhos válidos, parar e perguntar. Não escolher no escuro e não manter os dois "por enquanto".
+
+Conta como conflito:
+
+- Pedido que contradiz o guia, uma rule ou código já no repo.
+- Feature nova que duplica rota, tela ou tabela.
+- Migration que diverge do schema já aplicado.
+- Trocar o carrinho do navegador (exemplo A) por carrinho no banco sem decisão nova.
+
+Antes de editar:
+
+1. Nomear o conflito em até 3 bullets (o que existe × o proposto).
+2. Listar opções.
+3. Esperar a resposta.
+4. Implementar só a opção escolhida.
+
+Exceção: a decisão já está nesta conversa e cobre este conflito.
+
+Exemplo: o guia aceita carrinho no navegador ou no banco. A decisão deste repo é navegador. Não criar `carrinho_item` junto.

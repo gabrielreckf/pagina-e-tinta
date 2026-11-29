@@ -1,0 +1,20 @@
+---
+description: Avisar qual skill ou subagente entrou antes de seguir
+alwaysApply: true
+---
+
+# Transparência de skills
+
+Antes de ler e seguir uma skill, ou de chamar um subagente, avisar em 1-2 frases:
+
+1. Qual skill ou subagente.
+2. Para quê.
+3. Por que agora.
+
+Formato: "Vou usar **nome** para objetivo porque motivo."
+
+Avisar ao abrir skill em `.cursor/skills/` ou subagente. Não avisar a cada `Read`, `Grep` ou edição.
+
+Pedido técnico segue Objetivo → Passos → Validações → Riscos.
+
+Skill pedida pelo nome na mesma conversa: não repetir o aviso a cada turno.

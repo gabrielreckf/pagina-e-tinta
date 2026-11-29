@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.idea/
+.vscode/
+.venv/
+node_modules/
+dist/
+pgdata/
+backend/uploads/capas/*
+!backend/uploads/capas/.gitkeep

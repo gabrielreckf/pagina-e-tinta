@@ -1,0 +1,13 @@
+---
+description: Thinking em inglês; resposta final em português
+alwaysApply: true
+---
+
+# Thinking language
+
+Quem lê o chat não vê o raciocínio. Não traduzir o thinking para português.
+
+- Pensamento, plano e notas de ferramenta: inglês.
+- Texto visível (resposta, aviso de skill, commit, PR): português (Brasil).
+- Código, SQL, API, CLI e erro: como estão.
+- Não colar o raciocínio na resposta.

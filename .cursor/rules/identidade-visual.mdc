@@ -1,0 +1,23 @@
+---
+description: Identidade visual da livraria Página & Tinta - o enunciado cobra coerência com o nicho
+alwaysApply: true
+---
+
+# Identidade visual
+
+Enunciado, seção 6.2: a interface segue o nicho. O nicho deste trabalho é livraria de livro físico, Página & Tinta. CSS próprio em `frontend/src/styles/global.css`. Bootstrap, Tailwind ou biblioteca de componentes só se a livraria ficar mais coerente com isso.
+
+Aparência de livraria, em todas as telas (catálogo, carrinho, login e admin):
+
+- Fundo de papel (`#f6f1e7`), texto cor de tinta (`#2a2118`), destaque vinho (`#6b2d3c`). Sem painel azul de sistema.
+- Nome da loja em serifa, como capa de livro. Campo, botão e tabela em fonte de tela, para o formulário continuar legível.
+- Livro em card: capa ou, sem URL, bloco com o nome (nunca `img` quebrada), título, preço em reais, categoria. Estoque zero mostra “Esgotado”.
+- Catálogo em grade: uma coluna em 360px, três ou quatro no desktop. A página usa a largura da janela, com 60 px de cada lado.
+- Admin usa a mesma identidade. A lista pode ser mais densa. Não vira outro produto visual.
+
+Acessibilidade do enunciado continua obrigatória: um `h1` por página, HTML semântico, `alt` na capa, `label` visível, foco no teclado, botão com texto. Toda tela que chama a API tem carregando, erro e vazio.
+
+```text
+Card de livro sem capa → bloco com o nome, não uma imagem quebrada
+Preço na tela → Intl.NumberFormat em BRL
+```

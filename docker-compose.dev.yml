@@ -1,0 +1,31 @@
+# Dia a dia: recarrega API e tela ao salvar.
+# docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+# A conferência continua com docker compose up --build, sem este arquivo.
+
+services:
+  api:
+    volumes:
+      - ./backend:/app
+    environment:
+      WATCHFILES_FORCE_POLLING: "true"
+    command:
+      - sh
+      - -c
+      - alembic upgrade head && python scripts/seed.py && uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+  web:
+    image: projetogabriel-web-dev
+    build:
+      target: deps
+    environment:
+      VITE_API_URL: ${VITE_API_URL:-http://localhost:8000}
+      CHOKIDAR_USEPOLLING: "true"
+    volumes:
+      - ./frontend:/app
+      - web_node_modules:/app/node_modules
+    command: ["npm", "run", "dev"]
+    ports: !override
+      - "8080:8080"
+
+volumes:
+  web_node_modules:
