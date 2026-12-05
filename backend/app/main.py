@@ -10,7 +10,7 @@ from app.core.errors import registrar_erros
 from app.routers import auth, categorias, cupons, painel, pedidos, produtos, usuarios
 from app.services.capa_service import PASTA_CAPAS
 
-app = FastAPI(title="Página & Tinta", version="0.1.0")
+app = FastAPI(title="Bookmania", version="0.1.0")
 registrar_erros(app)
 
 app.add_middleware(

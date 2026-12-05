@@ -1,4 +1,4 @@
-# Padrão - Página & Tinta
+# Padrão - Bookmania
 
 Contrato do MVP da livraria. A rule `.cursor/rules/loja-mvp.mdc` aponta para cá. Se este índice e o código divergirem, vale o código até o documento ser corrigido no mesmo trabalho. Não manter as duas versões "por enquanto".
 

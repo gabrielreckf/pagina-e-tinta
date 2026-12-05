@@ -1,4 +1,4 @@
-# Documentação - Página & Tinta
+# Documentação - Bookmania
 
 Contrato durável do MVP. O guia da disciplina continua sendo a origem. Esta pasta registra o que este repositório decidiu e o que o código faz hoje.
 

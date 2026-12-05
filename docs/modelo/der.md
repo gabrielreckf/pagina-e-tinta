@@ -1,6 +1,6 @@
 # Modelo conceitual (DER)
 
-Livraria Página & Tinta. Sete entidades. O carrinho não é entidade: fica no navegador até o fechamento do pedido. Justificativa em [`../decisoes/DEC-2026-11-24-carrinho-navegador.md`](../decisoes/DEC-2026-11-24-carrinho-navegador.md). O cupom é o ponto extra de desconto: validade, limite de uso e percentual. O valor abatido fica gravado no pedido.
+Livraria Bookmania. Sete entidades. O carrinho não é entidade: fica no navegador até o fechamento do pedido. Justificativa em [`../decisoes/DEC-2026-11-24-carrinho-navegador.md`](../decisoes/DEC-2026-11-24-carrinho-navegador.md). O cupom é o ponto extra de desconto: validade, limite de uso e percentual. O valor abatido fica gravado no pedido.
 
 `item_pedido` é o detalhe do pedido. Liga pedido e produto e guarda a quantidade e o preço daquela compra. É o mestre-detalhe pedido, item e produto.
 

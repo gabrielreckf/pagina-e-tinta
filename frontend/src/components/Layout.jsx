@@ -16,7 +16,7 @@ export default function Layout() {
     <>
       <header className={usuario?.papel === "admin" ? "topo topo-admin" : "topo"}>
         <Link to="/" className="marca">
-          Página & Tinta
+          Bookmania
         </Link>
         <nav className="nav-principal" aria-label="Principal">
           <NavLink to="/" end>Catálogo</NavLink>
@@ -59,7 +59,7 @@ export default function Layout() {
       </main>
       <footer className="rodape">
         <div className="rodape-texto">
-          <p className="rodape-marca">Página &amp; Tinta</p>
+          <p className="rodape-marca">Bookmania</p>
           <p>Livros físicos, um pedido de cada vez.</p>
           <address className="rodape-dados">
             <span>Rua das Palmeiras, 128 — Bosque da Leitura, Campinas — SP</span>

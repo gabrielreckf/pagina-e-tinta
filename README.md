@@ -1,4 +1,4 @@
-# Página & Tinta
+# Bookmania
 
 Livraria virtual - MVP. Carrinho fica no navegador; login só para fechar o pedido.
 

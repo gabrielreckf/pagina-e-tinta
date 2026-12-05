@@ -4,7 +4,7 @@ Guia para quem recebe o arquivo compactado, sem Git nem repositório remoto.
 
 ## O que é
 
-Livraria **Página & Tinta**: catálogo, carrinho, pedidos, cupons e área admin. Tudo sobe com **Docker**.
+Livraria **Bookmania**: catálogo, carrinho, pedidos, cupons e área admin. Tudo sobe com **Docker**.
 
 ## Pré-requisitos
 
@@ -26,7 +26,7 @@ Livraria **Página & Tinta**: catálogo, carrinho, pedidos, cupons e área admin
    - `JWT_SECRET` (frase longa e aleatória)
    - `SEED_ADMIN_PASSWORD` (senha do admin da loja)
 
-   O login do admin será o e-mail em `SEED_ADMIN_EMAIL` (padrão: `admin@paginaetinta.local`) e a senha que você definir em `SEED_ADMIN_PASSWORD`.
+   O login do admin será o e-mail em `SEED_ADMIN_EMAIL` (padrão: `admin@bookmania.local`) e a senha que você definir em `SEED_ADMIN_PASSWORD`.
 
 5. Suba os containers (primeira vez pode demorar alguns minutos):
 

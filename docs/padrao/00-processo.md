@@ -2,7 +2,7 @@
 
 ## O que este repositório é
 
-Loja de livro físico, Página & Tinta. O guia AV5 manda a stack e os fluxos. Este padrão registra a decisão deste repo quando o guia deixa mais de um caminho.
+Loja de livro físico, Bookmania. O guia AV5 manda a stack e os fluxos. Este padrão registra a decisão deste repo quando o guia deixa mais de um caminho.
 
 Ordem já seguida: ambiente, banco, auth, catálogo da API, front do catálogo, carrinho, pedido, perfil. A conferência do zero é o bloco 9 do `CHECKLIST-MVP.md` e ainda não foi feita.
 

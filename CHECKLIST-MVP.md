@@ -1,4 +1,4 @@
-# Checklist do MVP - Página & Tinta
+# Checklist do MVP - Bookmania
 
 Ordem do guia. Os obrigatórios estão nos blocos 1 a 9. Os opcionais da seção 3.2 estão no bloco 10.
 

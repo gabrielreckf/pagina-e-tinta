@@ -12,7 +12,7 @@ A interface segue livraria de livro físico. CSS próprio em `frontend/src/style
 
 Favicon: `frontend/public/favicon.svg`, marcador vinho sobre fundo de papel (mesmo símbolo da marca). SVG próprio, sem licença de terceiros.
 
-Sem painel azul de sistema. Barras de rolagem finas, em tom de linha (`#c6b8a5`) sobre o fundo de papel — a da página e a da tabela de livros no admin usam o mesmo desenho. O nome Página & Tinta usa serifa, como capa. Cada título de tela (`h1`) usa Cormorant Garamond — serif de leitura, mais editorial que a Georgia da marca. Campo, botão, tabela e o miolo da página usam fonte de tela.
+Sem painel azul de sistema. Barras de rolagem finas, em tom de linha (`#c6b8a5`) sobre o fundo de papel — a da página e a da tabela de livros no admin usam o mesmo desenho. O nome Bookmania usa serifa, como capa. Cada título de tela (`h1`) usa Cormorant Garamond — serif de leitura, mais editorial que a Georgia da marca. Campo, botão, tabela e o miolo da página usam fonte de tela.
 
 A página usa a largura da janela, com uma faixa de 60 px de cada lado. O menu pode quebrar linha.
 
